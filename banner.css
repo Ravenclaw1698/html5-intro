@@ -1,0 +1,25 @@
+body {
+    max-width: 1270px;
+    background-color: lightpink;
+    margin: 0 auto;
+}
+.hero-container {
+    display: flex;
+    align-items: center;
+    background-color: lightgreen;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 1.25em;
+}
+.hero-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.hero-container button {
+    background-color: lightblue;
+    padding: 10px 30px;
+    font-size: 1.1em;
+    border-radius: 10px;
+    cursor: pointer;
+}
